@@ -3,16 +3,15 @@
 
 # Anbarasu S
 
-### Software Developer • Java • SQL • Web Development • UI/UX Design
+### Software Engineer • Java • SQL • Web Development • UI/UX Design
 
-<p><strong>Building clean, scalable software that solves real-world problems.</strong></p>
+> **Building software that solves real-world problems with clean design and continuous learning.**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Innovate.+🚀;Building+Ryzo;Founder+of+Trader+Mind;Always+Learning.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&center=true&vCenter=true&width=700&lines=Innovate.+🚀;Building+Ryzo;Founder+of+Trader+Mind;Always+Learning)](https://git.io/typing-svg)
 
 <a href="mailto:idealone11@gmail.com">
-<img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/anbarasu-s-210862373">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -23,82 +22,112 @@
 
 # 👨‍💻 About Me
 
-> **Problem Solver. Builder. Lifelong Learner.**
+I'm **Anbarasu S**, a Final Year **B.Tech Information Technology** student passionate about software engineering, product development, and user-centered design.
 
-I'm **Anbarasu S**, a Final Year B.Tech Information Technology student passionate about software engineering and product development.
+I enjoy transforming ideas into practical applications that are scalable, intuitive, and impactful. My current focus is strengthening my skills in **Java**, **SQL**, **Web Development**, and **UI/UX Design** while building projects that solve real-world problems.
 
-I enjoy building applications that are **simple, scalable, and user-focused**. My interests include Java, SQL, Web Development, UI/UX Design, SaaS products, and solving practical problems through technology.
-
-### Quick Snapshot
-
-| | |
-|---|---|
-| 🎓 Education | Final Year B.Tech IT |
-| 💼 Open To | Software Development Roles |
-| 🌱 Learning | Java • SQL • Web Development • UI/UX |
-| 🚀 Building | Ryzo (Gym SaaS) |
-| 📈 Founder | Trader Mind |
-| 🎯 Goal | Build impactful software products |
+I believe great software combines **clean code**, **thoughtful design**, and **continuous learning**.
 
 ---
 
-# 🚀 Featured Projects
+# 🚀 What I'm Building
 
-## 🏋️ Ryzo
-A Gym & Fitness SaaS platform featuring membership management, attendance, analytics, payments, and multi-branch support.
+## 🏋️ Ryzo — Gym Management SaaS
 
-## 📈 Trader Mind
-A trading journal platform designed to help traders analyze performance, psychology, and risk management.
+Ryzo is a SaaS platform designed to simplify gym operations for owners and fitness businesses.
 
-## 🛡️ Cyber Threat Analysis & Decision Support System
-Capstone project focused on cyber threat detection, analysis, and decision support.
+### Key Features
+- Membership Management
+- Attendance Tracking
+- Subscription & Payment Management
+- Multi-Branch Support
+- Business Analytics Dashboard
+- Member Progress Tracking
+- Modern UI/UX focused workflow
 
----
-
-# 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,mysql,html,css,javascript,git,github,vscode,figma"/>
-</p>
+**Goal:** Help gym owners manage their business efficiently through a scalable cloud-based platform.
 
 ---
 
-# 📊 GitHub Stats
+## 📈 Trader Mind — Trading Journal Platform
+
+Trader Mind helps traders improve consistency by tracking trades, performance, and trading psychology.
+
+### Features
+- Trade Journal
+- Risk Management Logs
+- Win/Loss Analytics
+- Trading Psychology Notes
+- Performance Dashboard
+- Personal Trading Statistics
+
+**Goal:** Enable traders to make data-driven decisions through structured journaling.
+
+---
+
+## 🛡 Cyber Threat Analysis & Decision Support System
+
+Academic Capstone Project focused on cyber security analysis.
+
+### Highlights
+- Threat Identification
+- Risk Assessment
+- Decision Support
+- Security Data Analysis
+- Reporting Dashboard
+
+**Goal:** Assist users in identifying cyber threats and improving security-related decision making.
+
+---
+
+# 🛠 Technical Skills
+
+### Languages
+- Java
+- SQL
+- HTML
+- CSS
+- JavaScript
+
+### Development
+- Web Development
+- UI/UX Design
+- Git & GitHub
+- VS Code
+- Figma
+
+---
+
+# 📚 Currently Learning
+
+- Advanced Java
+- Database Design
+- Software Engineering Principles
+- Full Stack Development
+- System Design Fundamentals
+
+---
+
+# 🎯 Career Objective
+
+Seeking opportunities as a **Software Developer** where I can contribute to meaningful products, strengthen my engineering skills, and continuously grow through real-world development experience.
+
+---
+
+# 🌐 Connect
+
+- 📧 Email: **idealone11@gmail.com**
+- 💼 LinkedIn: https://www.linkedin.com/in/anbarasu-s-210862373
+- 💻 GitHub: https://github.com/Anbu-77-dot
+
+---
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Anbu-77-dot&show_icons=true&theme=github_dark&hide_border=true"/>
+## 💡 Philosophy
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anbu-77-dot&layout=compact&theme=github_dark&hide_border=true"/>
+> **"Innovate. Build with purpose. Learn continuously."**
 
-</div>
-
----
-
-# 📈 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anbu-77-dot&theme=github-dark&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-## 💬 Quote
-
-### **Innovate. 🚀**
-
-*Build with purpose. Learn continuously. Deliver with impact.*
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile ⭐
+⭐ Thanks for visiting my profile!
 
 </div>
