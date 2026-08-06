@@ -1,135 +1,89 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f2027,50:203a43,100:2c5364&text=ANBARASU&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20|%20SaaS%20Builder%20|%20UI/UX%20Designer&descAlignY=62"/>
+# Hi there 👋 I'm Anbarasu
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=2500&pause=1000&center=true&vCenter=true&multiline=true&width=900&height=120&lines=Innovate.+🚀;Building+Ryzo+Fitness+SaaS;Founder+of+Trader+Mind;Java+%7C+SQL+%7C+Web+Development+%7C+UI%2FUX"/>
+### Final Year B.Tech Information Technology Student
+### Software Developer • UI/UX Designer • SaaS Builder
 
-</div>
-
----
-
-# 👋 About Me
-
-```yaml
-Name        : Anbarasu
-Education   : Final Year B.Tech Information Technology
-Role        : Software Developer
-Focus       : SaaS | Web Applications | UI/UX
-Current     : Learning Java, SQL & Full Stack Development
-Location    : India
-```
-
----
-
-# 🚀 Current Projects
-
-### 🏋️ Ryzo
-> Modern Gym & Fitness SaaS Platform
-
-✔ Membership Management
-
-✔ Attendance
-
-✔ Analytics Dashboard
-
-✔ Payment Tracking
-
-✔ Multi Branch Support
-
----
-
-### 📈 Trader Mind
-
-Trading Journal Platform
-
-✔ Trading Psychology
-
-✔ Risk Analytics
-
-✔ Performance Dashboard
-
-✔ Journal Management
-
----
-
-### 🛡 Cyber Threat Analysis & Decision Support System
-
-College Capstone Project
-
-✔ Threat Detection
-
-✔ Decision Support
-
-✔ Risk Assessment
-
----
-
-# 💻 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,mysql,html,css,javascript,figma,git,github,vscode"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Java+Developer;SQL+Learner;Web+Developer;UI%2FUX+Designer;Building+Real+World+Projects" />
 
 </div>
 
 ---
 
-# ⚡ GitHub Analytics
+## 🚀 About Me
 
-<div align="center">
+🎓 Final Year B.Tech Information Technology Student
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+💻 Passionate about building software that solves real-world problems.
 
-<img height="180em" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+🌱 Currently improving my skills in:
+- Java
+- SQL
+- Web Development
+- UI/UX Design
 
-</div>
+🚀 Projects
+- 🏋️ Ryzo — Gym & Fitness SaaS
+- 📈 Trader Mind — Trading Journal Platform
+- 🛡️ Cyber Threat Analysis & Decision Support System (Capstone Project)
 
 ---
 
-<div align="center">
+## 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=java,mysql,html,css,javascript,figma,git,github,vscode" />
+
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
-# 📈 Contribution Graph
+## 🏆 GitHub Trophies
 
-<div align="center">
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=15&row=1"/>
+
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
-# 🏆 GitHub Trophies
+## 🌐 Connect With Me
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=2&column=4"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
+<p align="center">
 
 <a href="mailto:idealone11@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/anbarasu-s-210862373">
@@ -140,15 +94,15 @@ College Capstone Project
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+</p>
 
 ---
 
-# 💡 Quote
-
 <div align="center">
 
-# **Innovate. 🚀**
+## 💡 Quote
+
+### **Innovate. 🚀**
 
 *"Build today. Improve tomorrow."*
 
@@ -156,30 +110,10 @@ College Capstone Project
 
 ---
 
-# 👀 Visitors
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue"/>
+![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue)
+
+⭐ **Thanks for visiting my profile!**
 
 </div>
-
----
-
-<div align="center">
-
-## ⚙ Always Learning
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&duration=2500&pause=1000&center=true&width=700&lines=Code+Every+Day.;Learn+Something+New.;Build+Real+Projects.;Never+Stop+Growing."/>
-
-</div>
-
----
-
-<div align="center">
-
-⭐ Thanks for visiting my profile!
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f2027,50:203a43,100:2c5364"/>
